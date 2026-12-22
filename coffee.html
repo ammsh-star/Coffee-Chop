@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Coffee Selection | Bean Boutique</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                Bean Boutique
+            </div>
+            
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="coffee.html">Coffee</a></li>
+                <li><a href="equipment.html">Equipment</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="offers.html">Offers</a></li>
+                <li><a href="cart.html">Cart 🛒</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="coffee-banner">
+
+        <h1>Discover Our Coffee</h1>
+
+        <p>Explore unique blends and exceptional coffee flavours.</p>
+
+    </section>
+
+    <!-- Coffee Search -->
+    <section class="coffee-search">
+
+        <h2>Find Your Perfect Coffee</h2>
+
+        <p class="animated-text">
+            Search your favourite coffee blends...
+        </p>
+
+        <input
+            type="text"
+            id="coffeeSearch"
+            placeholder="Search coffee..."
+            onkeyup="searchCoffee()"
+        >
+
+    </section>
+
+    <!-- Coffee Catalogue -->
+    <section class="coffee-catalogue">
+
+        <h2>Our Coffee Collection</h2>
+
+        <div class="coffee-container">
+
+            <div class="coffee-card">
+
+                <img src="../images/espresso.jpg" alt="Espresso coffee">
+
+                <h3>Classic Espresso</h3>
+
+                <p>
+                    A rich and strong coffee with a smooth,
+                    balanced flavour.
+                </p>
+
+                <p><strong>Tasting Notes:</strong> Chocolate and caramel.</p>
+
+                <p><strong>Brewing:</strong> Espresso machine.</p>
+
+                <h4>12,500MMK</h4>
+
+                <button onclick="addToCart('Classic Espresso', 12500)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+            <div class="coffee-card">
+
+                <img src="../images/arabica.jpg" alt="Arabica coffee beans">
+
+                <h3>Premium Arabica</h3>
+
+                <p>
+                    Carefully selected Arabica beans
+                    with a delicate and smooth taste.
+                </p>
+
+                <p><strong>Tasting Notes:</strong> Fruity and floral.</p>
+
+                <p><strong>Brewing:</strong> Pour-over.</p>
+
+                <h4>15,000MMK</h4>
+
+                <button onclick="addToCart('Premium Arabica', 15000)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+            <div class="coffee-card">
+
+                <img src="../images/colombian.jpg" alt="Colombian coffee">
+
+                <h3>Colombian Blend</h3>
+
+                <p>
+                    A smooth coffee blend with a
+                    rich aroma and balanced body.
+                </p>
+
+                <p><strong>Tasting Notes:</strong> Nutty and sweet.</p>
+
+                <p><strong>Brewing:</strong> French press.</p>
+
+                <h4>14,000MMK</h4>
+
+                <button onclick="addToCart('Colombian Blend', 14000)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Plugins Section -->
+    <section class="coffee-plugins">
+
+        <h2>Explore More Coffee Experiences</h2>
+
+        <div class="plugin-box">
+
+            <h3>Our Instagram Community</h3>
+
+            <p>
+                Follow our coffee community and discover
+                our latest coffee creations.
+            </p>
+
+            <a href="https://www.instagram.com/"
+               target="_blank">
+                Visit Instagram
+            </a>
+
+        </div>
+
+        <div class="plugin-box">
+
+            <h3>Google Maps</h3>
+
+            <p>
+                Find coffee shops and explore nearby
+                coffee destinations.
+            </p>
+
+            <a href="https://maps.google.com/"
+               target="_blank">
+                Explore Google Maps
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <h3>Bean Boutique</h3>
+
+        <p>Bringing people together, one cup at a time.</p>
+
+        <p>© 2026 Bean Boutique. All Rights Reserved.</p>
+
+    </footer>
+
+   <script src="../js/script.js"></script>
+
+</body>
+</html>
